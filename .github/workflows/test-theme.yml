@@ -1,18 +1,9 @@
 name: Test Theme v3
 
-on:
-  push:
-    branches: '*'
-    paths:
-      - '!v4/**'
-  pull_request:
-    branches: '*'
-    paths:
-      - '!v4/**'
-
+on: push
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
 
       - uses: actions/checkout@v3

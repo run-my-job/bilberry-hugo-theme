@@ -1,16 +1,9 @@
 name: Update README TOC
 
-on:
-  push:
-    branches: 
-      - 'master'
-    paths:
-      - 'README.md'
-      - 'v4/README.md'
-
+on: push
 jobs:
   update-toc:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: technote-space/toc-generator@v4
         name: Run TOC generator
